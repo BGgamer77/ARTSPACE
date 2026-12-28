@@ -1,0 +1,97 @@
+body{
+    background-color: rgb(255, 240, 217);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0px;
+    color: rgb(41,35,31);
+}
+
+ .welcome{
+    background-color: rgb(246,185,75);
+    padding: 80px 25px;
+    border-radius: 20px;
+    margin: 35px 50px;
+ }
+
+ .welcome h2{font-size: 40px;
+margin-bottom: 20px;}
+
+ .welcome p{
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 0 auto;
+ }
+
+ .welcome a{
+    display: inline-block;
+    background-color: rgb(41, 35, 31);
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 15px 28px;
+    border-radius: 30px;
+    margin-top: 25px;
+ }
+
+ .welcome a:hover{
+    background-color: rgb(80,65,55);
+ }
+
+ .about{
+    padding: 35px 20px;
+ }
+
+.about h2{
+    font-size: 28px;
+}
+
+.about p{
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 0 auto;
+}
+footer{
+    margin-top: 40px;
+    padding: 15px;
+    background-color: rgb(246,185,75);
+}
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    border-bottom: 3px solid rgb(246, 185,75);
+}
+.navbar h1{
+    font-size: 28px;
+    margin: 0;
+}
+
+.nav-links{
+    display:flex;
+    gap: 30px;
+}
+.nav-links a{
+    color: rgb(41,35,31);
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover{
+    color: rgb(220,110,60);
+}
+
+.explore-btn{
+    display: inline-block;
+    background-color: rgb(246, 185,75);
+    color: rgb(41, 35, 31);
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 25px;
+    margin-top: 20px;
+}
+.explore-btn:hover {
+    background-color: rgb(230,160,45);
+}
