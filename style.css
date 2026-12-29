@@ -198,3 +198,155 @@ footer{
         grid-template-columns: 1fr;
     }
 }
+
+
+.artists-heading {
+    text-align: center;
+    margin: 55px 20px 40px;
+}
+.artists-heading h2 {
+    font-size: 36px;
+    color: rgb(70, 45, 90);
+}
+.artists-heading p {
+    color: rgb(100, 90, 100);
+    font-size: 17px;
+}
+.artist-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 20px 60px 60px;
+}
+.artist-card {
+    display: block;
+    background-color: rgb(255, 255, 255);
+    padding: 12px;
+    border: 2px solid rgb(230, 210, 190);
+    border-radius: 12px;
+    text-decoration: none;
+    color: rgb(55, 45, 60);
+    text-align: center;
+    transition: 0.3s;
+}
+.artist-card:hover {
+    transform: translateY(-6px);
+    border-color: rgb(246, 185, 75);
+}
+.artist-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.artist-card h3 {
+    font-size: 17px;
+    margin: 15px 5px 10px;
+}
+
+
+@media (max-width: 800px) {
+    .artist-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .artist-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Artist profile page */
+
+.artist-profile {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.artist-intro {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background-color: rgb(255, 255, 255);
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.artist-intro img {
+    width: 250px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.artist-info h2 {
+    color: rgb(70, 45, 90);
+    font-size: 30px;
+}
+
+.artist-years {
+    color: rgb(170, 125, 75);
+    font-size: 16px;
+}
+
+.artist-info p {
+    line-height: 1.7;
+}
+
+.artist-works {
+    margin-top: 50px;
+}
+
+.artist-works h2 {
+    color: rgb(70, 45, 90);
+    margin-bottom: 25px;
+}
+
+.artist-work-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.artist-work-card {
+    background-color: rgb(255, 255, 255);
+    padding: 12px;
+    border: 2px solid rgb(230, 210, 190);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.artist-work-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.artist-work-card h3 {
+    color: rgb(70, 45, 90);
+}
+
+.artist-work-card p {
+    color: rgb(100, 90, 100);
+}
+
+.back-artists-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 12px 25px;
+    background-color: rgb(246, 185, 75);
+    color: rgb(55, 45, 60);
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.back-artists-btn:hover {
+    background-color: rgb(230, 155, 45);
+}
+
