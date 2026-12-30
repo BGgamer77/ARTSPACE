@@ -40,13 +40,33 @@ While building ARTSPACE, I learned more about:
 - Working with images and arranging them.
 - Creating consistent designs across pages.
 - Fixing errors and improving my code
-- 
+
 ## How to View
 
 1. Download or clone this project.
 2. Open the ARTSPACE folder.
 3. Open `index.html` in a browser.
 4. Explore the different pages using the navigation bar.
+
+## AI Usage
+
+I used AI tools like ChatGPT to help
+understand coding concepts, troubleshoot
+errors, and get suggestions while building
+this project.
+I wrote, edited, and tested the code
+while developing the project myself.
+
+## Website Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Artists
+![Artists](screenshots/artists.png)
+
+### Arts
+![Arts](screenshots/arts.png)
 
 ## A Little Note
 
