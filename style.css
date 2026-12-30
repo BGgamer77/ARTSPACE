@@ -259,9 +259,6 @@ footer{
     }
 }
 
-
-/* Artist profile page */
-
 .artist-profile {
     max-width: 1000px;
     margin: 60px auto;
@@ -311,7 +308,9 @@ footer{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 25px;
+    margin-top: 25px;
 }
+
 
 .artist-work-card {
     background-color: rgb(255, 255, 255);
@@ -323,9 +322,9 @@ footer{
 
 .artist-work-card img {
     width: 100%;
-    height: 250px;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
-    border-radius: 8px;
+    border-radius: 10px;
 }
 
 .artist-work-card h3 {
@@ -338,7 +337,7 @@ footer{
 
 .back-artists-btn {
     display: inline-block;
-    margin-top: 35px;
+    margin: 25px 0 0 30px;
     padding: 12px 25px;
     background-color: rgb(246, 185, 75);
     color: rgb(55, 45, 60);
@@ -349,4 +348,143 @@ footer{
 .back-artists-btn:hover {
     background-color: rgb(230, 155, 45);
 }
+
+@media (max-width: 650px) {
+    .artist-intro {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .artist-intro img {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .artist-work-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .artist-profile {
+        margin: 25px auto;
+    }
+}
+
+.about-heading {
+    text-align: center;
+    margin: 55px 20px 40px;
+}
+
+.about-heading h2 {
+    font-size: 36px;
+    color: rgb(70, 45, 90);
+}
+
+.about-heading p {
+    color: rgb(100, 90, 100);
+    font-size: 17px;
+}
+
+.about-container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 10px 25px 60px;
+}
+
+.about-box {
+    background-color: rgb(255, 255, 255);
+    padding: 25px 30px;
+    margin-bottom: 22px;
+    border: 2px solid rgb(230, 210, 190);
+    border-radius: 12px;
+}
+
+.about-box h2 {
+    color: rgb(100, 65, 120);
+    font-size: 23px;
+    margin-top: 0;
+}
+
+.about-box p {
+    color: rgb(80, 75, 80);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.about-note {
+    background-color: rgb(255, 239, 210);
+    padding: 28px 30px;
+    margin-top: 35px;
+    border-radius: 12px;
+}
+
+.about-note h2 {
+    color: rgb(120, 75, 45);
+}
+
+.about-note p {
+    color: rgb(85, 70, 60);
+    line-height: 1.8;
+}
+
+.contact-heading {
+    text-align: center;
+    margin-top: 65px;
+}
+
+.contact-heading h1 {
+    font-size: 42px;
+    color: rgb(230, 125, 55);
+}
+
+.contact-heading p {
+    font-size: 17px;
+    color: rgb(90, 80, 70);
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px 70px;
+}
+
+.contact-box {
+    background-color: rgb(255, 255, 255);
+    width: 550px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.contact-box h2 {
+    color: rgb(230, 125, 55);
+}
+
+.contact-box h3 {
+    margin-top: 30px;
+    color: rgb(80, 65, 55);
+}
+
+.contact-box p {
+    color: rgb(85, 80, 75);
+    line-height: 1.7;
+}
+
+.contact-note {
+    margin-top: 35px;
+    font-style: italic;
+    color: rgb(190, 125, 65);
+}
+
+
+
+
+
+
+
+
+
+
+
+
 
